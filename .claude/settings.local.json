@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(corepack --version)",
+      "Bash(npx --yes pnpm --version)",
+      "Bash(corepack enable *)",
+      "Bash(corepack use *)",
+      "Bash(corepack prepare *)",
+      "Bash(pnpm --version)",
+      "Bash(pnpm install *)"
+    ]
+  }
+}
